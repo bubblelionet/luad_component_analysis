@@ -52,6 +52,4 @@ python luad_component_analysis.py --config config.yaml
 - All knobs in `config.yaml`.
 - Seed set where applicable. Scanpy’s Wilcoxon is deterministic given fixed inputs.
 
-## License
 
-MIT
