@@ -1,7 +1,7 @@
 
 # LUAD Component DEG & Spatial Plot (Reproducible Runner)
 
-This mini-project makes your LUAD component analysis **portable and reproducible**.  
+This script does LUAD component analysis **initially for CellNEST revision**.  
 It:
 1) loads a 10x Visium matrix (TD1),
 2) attaches spatial coordinates from a positions CSV,
@@ -13,15 +13,12 @@ It:
 ## Quick Start
 
 ```bash
-# 1) Create and activate a fresh environment (conda example)
-conda create -y -n luad_comp python=3.10
-conda activate luad_comp
-
+# 1) Make sure the environment is set up
 # 2) Install requirements
 pip install -r requirements.txt
 
-# 3) Edit config.yaml to point to your data
-#    (paths on your cluster; components to analyze; output folder)
+# 3) Edit config.yaml to point to required data
+#    (paths on the cluster; components to analyze; output folder)
 
 # 4) Run
 bash run.sh
@@ -45,9 +42,9 @@ python luad_component_analysis.py --config config.yaml
 
 ## Notes
 
-- We normalize **then** log1p (Scanpy best practice).
+- First normalize **then** log1p (Scanpy best practice).
 - XY swapping is configurable (`flip_xy: true` in `config.yaml`) to match your original script.
-- You can add more components via `components:` in `config.yaml`.
+- User can add more components via `components:` in `config.yaml`.
 
 ## Reproducibility
 
