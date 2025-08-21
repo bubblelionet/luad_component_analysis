@@ -1,5 +1,5 @@
 
-# LUAD Component DEG & Spatial Plot (Reproducible Runner)
+# LUAD Component DEG & Spatial Plot
 
 This script does LUAD component analysis **initially for CellNEST revision**.  
 It:
