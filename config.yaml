@@ -1,0 +1,38 @@
+# --- Edit paths to specific cluster locations ---
+data_folder: "/cluster/projects/schwartzgroup/fatema/data/LUAD/LUAD_GSM5702473_TD1"
+positions_csv: "/cluster/projects/schwartzgroup/fatema/data/LUAD/LUAD_GSM5702473_TD1/GSM5702473_TD1_tissue_positions_list.csv"
+nest_output_csv: "/cluster/projects/schwartzgroup/fatema/NEST/output/LUAD_TD1/LUAD_TD1_ccc_list_top5000.csv"
+
+# In the positions file, which columns hold x,y?
+# If the file has no headers, set has_header: false and list indices (0-based) for columns.
+positions_format:
+  has_header: false
+  barcode_col: 0
+  x_col: 4
+  y_col: 5
+
+# Flip x/y to match the prior script behavior
+flip_xy: true
+
+# Which components to tag from NEST CCC (strings in AnnData.obs)
+components: [ "5", "9", "14" ]
+
+# Component to highlight in a dedicated figure
+highlight_component: "14"
+
+# Number of top genes to plot per component
+top_n_genes: 50
+
+# Spatial plotting options
+spot_size: 100
+point_size: 1.5
+cmap: "magma_r"
+
+# Output directory (will be created if missing)
+output_dir: "./outputs"
+
+# Pairwise comparisons (tuples of [group, reference])
+pairwise:
+  - [ "5", "9" ]
+  - [ "5", "14" ]
+  - [ "9", "14" ]
